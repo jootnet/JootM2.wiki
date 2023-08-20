@@ -123,7 +123,7 @@ Then start the site by executing the following command
 ```powershell
 npm i node-7z-archive --save-dev
 npm i express --save-dev
-npm i cros --save-dev
+npm i cors --save-dev
 
 node .\JootM2ResourceServer.mjs
 ```
