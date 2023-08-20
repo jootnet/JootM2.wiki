@@ -92,14 +92,14 @@ function genResourcesJson() {
     fs.readdirSync(path.join(targetDir, mapDir)).forEach((file) => {
         var fileNameLower = file.toLowerCase();
         if (fileNameLower.endsWith("map")) {
-            maps[file.split('.')[0]] = mapDir + '/' + file;
+            maps[fileNameLower.split('.')[0]] = mapDir + '/' + file;
         }
     });
     const wavs = {}
     fs.readdirSync(path.join(targetDir, wavDir)).forEach((file) => {
         var fileNameLower = file.toLowerCase();
         if (fileNameLower.endsWith("wav")) {
-            wavs[file.split('.')[0]] = wavDir + '/' + file;
+            wavs[fileNameLower.split('.')[0]] = wavDir + '/' + file;
         }
     });
     fs.writeFileSync(path.join(targetDir, "resources.json"), JSON.stringify({ images, maps, wavs}))
