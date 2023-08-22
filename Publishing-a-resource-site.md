@@ -127,5 +127,6 @@ npm i cors --save-dev
 
 node .\JootM2ResourceServer.mjs
 ```
+
 > [!IMPORTANT]
 > Please perform the operation of this article in an empty folder
